@@ -1,0 +1,2 @@
+D:\NavesUSFXLab032026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFXLab032026\Definitions.NavesUSFXLab032026.h
+D:\NavesUSFXLab032026\Source\NavesUSFXLab032026\NavesUSFXLab032026.h

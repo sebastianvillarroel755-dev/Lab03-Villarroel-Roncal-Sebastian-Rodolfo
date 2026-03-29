@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "NavesUSFXLab032026",
+			"Path": "D:\\NavesUSFXLab032026\\Source\\NavesUSFXLab032026.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "NavesUSFXLab032026Editor",
+			"Path": "D:\\NavesUSFXLab032026\\Source\\NavesUSFXLab032026Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
